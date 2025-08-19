@@ -94,7 +94,7 @@ Examples:
 
 ### Traits
 
-TODO:
+Strong, Quick, Hardy, Dead-shot, Eidetic memory, Absolute direction, Ambidextrous, Double-jointed, Iron will, Big, Small, Young, Old, Well-read, Noble, Connected, Aware, Sixth sense, Attractive, Brave, Famous, Lucky, Wealthy, Slippery, Athletic, Acrobatic, Natural Leader, Imbued, Improviser, Tenacious, Devout, Jack-of-all-trades, Streetwise, Scrounger, Creative, Well-mannered, Keen senses, Animal Affinity, Calm, Haggler, Inconspicuous, Intimidating, Tactician, Diplomatic, Quick Draw, Quick shot, Resilient, Self-sufficient, Surefooted, Fit, Sneaky, Devious, Accurate, Well traveled, Time sense, Direction sense, Augmented, Dapper, Well-dressed, Flexible, High pain tolerance, Dark vision, Puppy dog eyes, Pure of heart, Witty, Status, Unusual, Strange, Voice, Riveting Performer, Artistic, Mimic, Intuitive     
 
 ### Attributes
 
@@ -190,7 +190,7 @@ zones: engaged, near, far, unengaged
 
 ## Conditions
 
-frightened, exhausted, stunned, poisoned, held, sickened, starving, blind, deaf, chilled, drowning, weakened, asleep, drunk, controlled, dead, dying, burning, itchy, cursed, blessed, etc.
+frightened, exhausted, stunned, poisoned, held, sickened, starving, blind, deaf, chilled, drowning, weakened, asleep, drunk, controlled, dead, dying, burning, itchy, cursed, blessed, augmented, aided, agitated, etc.
 
 ## License
 
