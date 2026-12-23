@@ -1,6 +1,6 @@
 # Powers
 
-Magic, psionics, and integrated cyberware all run through one rule set called **Powers**. Whether you call it spellcraft, telepathy, or overdrive hardware, the math stays the same.
+Magic, psionics, and integrated cyberware all run through one rule set called **Powers**. Whether you call it spellcraft, telepathy, or cybernetics, the math stays the same.
 
 ---
 
@@ -19,13 +19,11 @@ If your **WILL** is already **0**, you cannot push a Power without first catchin
 
 ## Outcomes and Cost
 
-Because you already spent **1 WILL** to attempt the Power, every result has a clear weight:
-
-* **Critical Success (TN +5 or higher, or triple 6s):** Full effect plus a bonus edge, extra damage, or free positioning.
-* **Success (TN to TN +4):** The Power lands cleanly as described.
-* **Near Miss (1–2 below TN):** It still works, **with a catch**—noise, draw of attention, reduced duration, or a minor complication. No extra **WILL** is lost.
-* **Failure (3 or more below TN):** The Power fizzles. Your **1 WILL** is still spent.
 * **Critical Failure (triple 1s):** The Power backfires. It fails and inflicts **1d3** extra **WILL** damage (or leaves you off-balance until your next turn).
+* **Failure (3 or more below TN):** The Power fizzles. Your **1 WILL** is still spent.
+* **Success with a Cost (1–2 below TN):** It still works, **with a catch** - noise, draw of attention, reduced duration, or a minor complication. No extra **WILL** is lost.
+* **Success (TN to TN +4):** The Power lands cleanly as described.
+* **Critical Success (TN +5 or higher, or triple 6s):** Full effect plus a bonus edge, extra damage, or free positioning.
 
 ---
 

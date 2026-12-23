@@ -1,6 +1,6 @@
 # Starter Scenarios
 
-Pick one frame below to launch a first session in five minutes. Each gives a **Hook**, **Three Beats**, and a **Twist** you can adapt on the fly.
+Pick one setup below to launch your first session. Each scenario gives a **Hook**, **Three Beats**, and a **Twist** you can adapt on the fly.
 
 ---
 
@@ -33,7 +33,7 @@ Pick one frame below to launch a first session in five minutes. Each gives a **H
   1. **Airlock Breach:** Dock and seal the hatch (**Pilot, TN 12**). Inside, emergency lights strobe over frost-covered bulkheads and zero-G debris.
   2. **Operations Deck:** Restore auxiliary power (**Mechanics or Computers, TN 12**) while avoiding or fighting **2 Combat Droids** stuck in lockdown mode.
   3. **The Cargo Bay:** A **Void Corsair** crew has rigged the beacon to lure salvage ships. Negotiate, sabotage their thruster pack, or fight for the control room.
-* **Twist:** The station isn't abandoned—a lone stowaway **Psionic Enforcer** is holding the life-support core together and only trusts someone who refuses to shoot first.
+* **Twist:** The station isn't abandoned - a lone stowaway **Psionic Enforcer** is holding the life-support core together and only trusts someone who refuses to shoot first.
 
 ---
 
