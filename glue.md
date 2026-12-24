@@ -18,7 +18,7 @@ GLUE aims to provide a role-playing game experience that:
 To play a game using GLUE, you need:
 
 - these rules
-- a six-sided dice (although four for each player is best)
+- a six-sided die (although four dice for each player is best)
 - paper and something to write with and/or your preferred digital environment
 
 ---
@@ -27,9 +27,9 @@ To play a game using GLUE, you need:
 
 When the outcome of an action is uncertain and matters to the story, roll **three six-sided dice (3d6)** and add your relevant **Stat Bonus** and **Skill Level**. Compare the total to a fixed **Target Number (TN)**.
 
-**Formula:** `3d6 + Stat Bonus + Skill Level >= TN`
+**Basic Rule:** `3d6 + Stat Bonus + Skill Level >= TN`
 
-If no skill applies, add only your **Stat Bonus**. If the GM agrees the task is effortless or impossible, do not roll.
+If you have no rank in the relevant Skill, apply the **Untrained** penalty (`-3`) instead of a Skill Level. If no Skill applies to the task at all, add only your **Stat Bonus**. If the GM agrees the task is effortless or impossible, do not roll.
 
 ---
 
@@ -46,22 +46,30 @@ If no skill applies, add only your **Stat Bonus**. If the GM agrees the task is 
 
 ## Degrees of Success
 
-* **Critical Failure (triple 1s):** The attempt goes badly wrong—suffer a serious setback, exposure, or hazard.
-* **Failure (3 or more below TN):** The attempt fails. The situation shifts against you; you cannot retry the exact same approach without changing the circumstances.
-* **Success with a Cost (1–2 below TN):** You accomplish the goal, **at a cost**. The GM introduces a minor complication, a delay, lost gear, or a less effective result.
-* **Success (TN to TN +4):** You do what you set out to do.
-* **Critical Success (TN +5 or higher, or triple 6s):** You succeed with flair—gain extra effect, bonus damage, or a clear advantage on your next move.
+| | | |
+|---|---|---|
+| **Critical Failure**    | 3 (triple 1s)      | The attempt goes badly wrong. Suffer a serious setback, exposure, or hazard. |
+| **Failure**             | 3 or more below TN | The attempt fails. The situation shifts against you; you cannot retry the exact same approach without changing the circumstances. |
+| **Success with a Cost** | 1-2 below TN       | You accomplish the goal, **at a cost**. The GM introduces a minor complication, a delay, lost gear, or a less effective result. |
+| **Success**             | TN to TN +4        | You do what you set out to do. |
+| **Critical Success**    | TN +5 or higher, or 18 (triple 6s) | You succeed with flair. Gain extra effect, bonus damage, or a clear advantage on your next move. |
 
 ---
 
 ## Advantage and Disadvantage
 
-When circumstances clearly favour or hinder your character - high ground, proper tools, darkness, injury - the GM grants **Advantage** or **Disadvantage**.
+When circumstances clearly favour or hinder your character (high ground, proper tools, darkness, injury), the GM grants **Advantage** or **Disadvantage**.
 
 * **Advantage:** Roll **4d6**, drop the **lowest** die, and keep the highest three.
 * **Disadvantage:** Roll **4d6**, drop the **highest** die, and keep the lowest three.
 
-Multiple sources of Advantage or Disadvantage do not stack. If you have both advantage and disadvantage, they cancel each other and you roll a normal **3d6**.
+Multiple sources of Advantage or Disadvantage do not stack. If you have both advantage and disadvantage, they cancel each other and you make a normal **3d6** roll.
+
+---
+
+## AI Disclaimer
+
+This product utilised AI during its development.
 
 ---
 
@@ -71,10 +79,10 @@ This work is released into the public domain under **CC0 1.0 Universal**. You ar
 
 # Character Creation
 
-Building a character is quick and easy! 
+Building a character is quick and easy!
 
 - Assign your **Stats**
-- Pick your **Skills** 
+- Pick your **Skills**
 - Choose three **Traits**
 - Note your starting **Gear**
 
@@ -113,18 +121,18 @@ Your Stat's current value sets the **Stat Bonus** added to your rolls. If damage
 
 | Stat Value | Stat Bonus | Description |
 |---|---|---|
-| **3–5** | `-2` | Weak or severely impaired |
-| **6–8** | `-1` | Average baseline |
-| **9–11** | `0` | Capable and reliable |
-| **12–14** | `+1` | Sharp and seasoned |
-| **15–17** | `+2` | Peak human potential |
+| **3-5** | `-2` | Weak or severely impaired |
+| **6-8** | `-1` | Average baseline |
+| **9-11** | `0` | Capable and reliable |
+| **12-14** | `+1` | Sharp and seasoned |
+| **15-17** | `+2` | Peak human potential |
 | **18+** | `+3` | Exceptional or augmented |
 
 ---
 
 ## Traits
 
-Every character starts with **three Traits** - brief keywords that define your background, quirks, gear edge, or flaws. Each Trait pairs a short label with **one** mechanical hook:
+Every character starts with **three Traits** (brief keywords that define your background, quirks, gear edge, or flaws). Each Trait pairs a short label with **one** mechanical hook:
 
 1. **Always On:** `+1` (or `-1`) whenever you make a specific type of roll.
 2. **Conditional:** `+2` (or `-2`) when a specific trigger applies.
@@ -149,7 +157,7 @@ New characters begin with **6 skill points** to spend (or **4** for Gritty, **8*
 
 | Rank | Bonus | Meaning |
 |---|---|---|
-| **n/a** | `-3` | Untrained |
+| **n/a** | `-3` | Untrained; heavy penalty outside your background |
 | **0**   | `+0` | Basic Training; rely on your Stat Bonus |
 | **1**   | `+1` | Trained; competent under normal pressure |
 | **2**   | `+2` | Veteran; reliable in tough spots |
@@ -160,7 +168,7 @@ New characters begin with **6 skill points** to spend (or **4** for Gritty, **8*
 ## Skill List
 
 * **Athletics** - Climbing, jumping, swimming, sprinting, dodging, and holding on.
-* **Combat, Melee** - Melee weapons, and brawling.
+* **Combat, Melee** - Melee weapons and brawling.
 * **Combat, Ranged** - Firearms, bows, and thrown gear.
 * **Computers** - Programming, hacking, sensor sweeps, communications, and digital forensics.
 * **Influence** - Persuading, bluffing, intimidating, bartering, commanding, and reading motives.
@@ -192,7 +200,7 @@ Skills are never locked to a single Stat. The GM pairs whichever Stat and Skill 
 
 # Action, Combat, and Damage
 
-Combat uses the same **3d6** engine as everything else. 
+Combat uses the same **3d6** engine as everything else.
 
 Keep scenes moving: declare intent, resolve the roll, apply soak and spillover, and hand the spotlight to the next threat.
 
@@ -200,7 +208,7 @@ Keep scenes moving: declare intent, resolve the roll, apply soak and spillover, 
 
 ## Initiative and Turns
 
-At the start of combat, roll **3d6 + DEX Bonus** (or **Perception** if ambushing) to set turn order. Ties go to the higher **DEX** score, then simultaneous action.
+At the start of combat, roll **3d6 + DEX Bonus** (or **Perception** if ambushing) to set turn order. Ties go to the higher **DEX** score, then action occurs simultaneously.
 
 On your turn, take **one major action** (attack, activate a Power, sprint, administer aid, manipulate a complex mechanism) and **one minor action** (step into cover, draw gear, stand up, speak a short warning).
 
@@ -208,16 +216,20 @@ On your turn, take **one major action** (attack, activate a Power, sprint, admin
 
 ## Attack Rolls
 
-Make a **Combat** roll against the target's **Defense TN** (default **12**; **15** for heavy cover or a fast/evasive target; **9** for a point-blank or distracted foe).
+Make a **Combat** roll against the target's **Defense TN** 
 
-* **Melee:** `3d6 + STR Bonus (or DEX Bonus for finesse) + Combat`
-* **Ranged:** `3d6 + DEX Bonus + Combat`
+- **12** (default)
+- **15** for heavy cover or a fast/evasive target
+- **9** for a point-blank or distracted foe
 
-Use the **Degrees of Success** from Page 1. A **Near Miss** still grazes or forces the target back, but costs ammo, position, or leaves you open.
+* **Melee:** `3d6 + STR Bonus (or DEX Bonus for finesse) + Combat, Melee`
+* **Ranged:** `3d6 + DEX Bonus + Combat, Ranged`
+
+Use the **Degrees of Success** from the Core Mechanic. A **Near Miss** (Success with a Cost) still grazes or forces the target back, but costs ammo, position, or leaves you open.
 
 ---
 
-## Weapons and Armor
+## Weapons and Armour
 
 | Weapon Tier | Damage | Examples |
 |---|---|---|
@@ -225,7 +237,9 @@ Use the **Degrees of Success** from Page 1. A **Near Miss** still grazes or forc
 | **Standard** | `1d6` | Dagger, sword, bow, service pistol, stun baton |
 | **Heavy** | `2d6` | Greatsword, battle rifle, shotgun, plasma lance |
 
-| Armor Tier | Soak | Examples |
+*`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
+
+| Armour Tier | Soak | Examples |
 |---|---|---|
 | **None** | `0` | Street clothes, robes, flight suit |
 | **Standard** | `2` | Leather, kevlar vest, light carapace |
@@ -235,9 +249,9 @@ Use the **Degrees of Success** from Page 1. A **Near Miss** still grazes or forc
 
 ## Damage, Soak, and Spillover
 
-Subtract the target's **Armor Soak** from the weapon's damage roll. If any damage remains, apply it in layers:
+Subtract the target's **Armour Soak** from the weapon's damage roll. If any damage remains, apply it in layers:
 
-1. **Superficial Damage (HT):** Armor and grit absorb the worst of it, so remaining damage first reduces **HT**. A **HT** drop represents bruises, scrapes, becoming winded or shaky.
+1. **Superficial Damage (HT):** Armour and grit absorb the worst of it, so remaining damage first reduces **HT**. An **HT** drop represents bruises, scrapes, becoming winded or shaky.
 2. **Real Damage (STR or DEX):** Once **HT** reaches **0**, extra damage spills into **STR** (blunt trauma, broken ribs) or **DEX** (limping, impaired limbs). The attacker or GM picks which physical Stat takes the hit.
 3. **Down and Out:** Any Stat at **0** leaves you **Down** (unable to stand or act effectively). If **two Stats** reach **0**, you are **Out / Dying** and need immediate stabilization.
 
@@ -246,7 +260,9 @@ Subtract the target's **Armor Soak** from the weapon's damage roll. If any damag
 ## Recovery
 
 * **Catch Your Breath (Short Rest):** After a few quiet minutes, restore **1d3 HT** (or clear one minor condition).
-* **Long Rest (Cinematic):** A full night's sleep in a safe spot restores **all Stats (including STR, DEX, HT, and WILL)** to their starting values. Serious scars or conditions stay strictly as narrative Traits if the table wants them.
+* **Long Rest (Cinematic):** A full night's sleep in a safe spot restores **all Stats (including STR, DEX, HT, and WILL)** to their starting values. Serious scars or conditions become narrative Traits, if the table wants them.
+
+*`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
 
 # Powers
 
@@ -256,12 +272,14 @@ Magic, psionics, and integrated cyberware all run through one rule set called **
 
 ## Invoking a Power
 
-Declare the effect and spend **1 WILL** to push it through. Roll **3d6 + WILL Bonus (or INT Bonus for technical rigs) + Arcana** against a **TN** scaled by ambition:
+Declare the effect and spend **1 WILL** to push it through. Roll **3d6 + WILL Bonus (or INT Bonus for technical rigs) + Powers (Arcana in fantasy)** against a **TN** scaled by ambition:
 
-* **9 (Minor):** Light, flare, short-range ping, minor boost, quick ward.
-* **12 (Standard):** Blast, bind, read surface thoughts, overclock a tool.
-* **15 (Major):** Wall, teleport a short hop, veil a squad, heavy surge.
-* **18 (Dramatic):** Storm, mass mind-shift, reality anchor, full-rig override.
+| | | |
+|---|---|---|
+| **Minor** | 9 |  Light, flare, short-range ping, minor boost, quick ward. |
+| **Standard** | 12 |  Blast, bind, read surface thoughts, overclock a tool. |
+| **Major** | 15 |  Wall, teleport a short hop, veil a squad, heavy surge. |
+| **Dramatic** | 18 |  Storm, mass mind-shift, reality anchor, full-rig override. |
 
 If your **WILL** is already **0**, you cannot push a Power without first catching your breath on a rest.
 
@@ -269,17 +287,21 @@ If your **WILL** is already **0**, you cannot push a Power without first catchin
 
 ## Outcomes and Cost
 
-* **Critical Failure (triple 1s):** The Power backfires. It fails and inflicts **1d3** extra **WILL** damage (or leaves you off-balance until your next turn).
-* **Failure (3 or more below TN):** The Power fizzles. Your **1 WILL** is still spent.
-* **Success with a Cost (1–2 below TN):** It still works, **with a catch** - noise, draw of attention, reduced duration, or a minor complication. No extra **WILL** is lost.
-* **Success (TN to TN +4):** The Power lands cleanly as described.
-* **Critical Success (TN +5 or higher, or triple 6s):** Full effect plus a bonus edge, extra damage, or free positioning.
+| | | |
+|---|---|---|
+| **Critical Failure**    | 3 (triple 1s)      | The Power backfires. It fails and inflicts **1d3** extra **WILL** damage (or leaves you off-balance until your next turn). |
+| **Failure**             | 3 or more below TN | The Power fizzles. Your **1 WILL** is still spent. |
+| **Success with a Cost** | 1-2 below TN       | It still works, **with a catch** - noise, unwanted attention, reduced duration, or a minor complication. No extra **WILL** is lost. |
+| **Success**             | TN to TN +4        | The Power lands cleanly as described. |
+| **Critical Success**    | TN +5 or higher, or triple 6s | Full effect plus a bonus edge, extra damage, or free positioning. |
+
+*`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
 
 ---
 
 ## Genre Skins
 
-* **Fantasy:** Incantations, talismans, and patron pacts.
+* **Fantasy:** Incantations (Arcana), talismans, and patron pacts.
 * **Modern / Cyberpunk:** Wetware bursts, signal ghosts, and black-market implants.
 * **Space Opera:** Psionic disciplines, harmonic drives, and shipboard conduits.
 
@@ -294,11 +316,11 @@ Equipment uses broad **Cost Tiers** instead of itemized currency lists. Whether 
 | Tier | Label | Examples |
 |---|---|---|
 | **0** | **Trivial** | Rope, rations, flashlight, basic tool, cloth cloak, comm-tag |
-| **1** | **Standard** | Standard weapon, Standard armor, medkit, lockpicks, datapad |
-| **2** | **Expensive** | Heavy weapon, Heavy armor, vehicle, encrypted deck, rare reagent |
+| **1** | **Standard** | Standard weapon, Standard armour, medkit, lockpicks, datapad |
+| **2** | **Expensive** | Heavy weapon, Heavy armour, vehicle, encrypted deck, rare reagent |
 | **3** | **Restricted** | Military ordnance, starship module, prototype implant, relic |
 
-New characters begin with **one Standard weapon**, **one suit of Standard armor**, **three Trivial items**, and **one Tier 1 tool** suited to their highest Skill.
+New characters begin with **one Standard weapon**, **one suit of Standard armour**, **three Trivial items**, and **one Tier 1 tool** suited to their highest Skill.
 
 ---
 
@@ -310,12 +332,14 @@ New characters begin with **one Standard weapon**, **one suit of Standard armor*
 | **Standard** (`1d6`) | `1d6` | Sword, spear, shortbow | Service pistol, SMG, bat | Blaster pistol, vibroblade |
 | **Heavy** (`2d6`) | `2d6` | Greatsword, crossbow, axe | Shotgun, assault rifle | Plasma rifle, boarding cannon |
 
+*`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
+
 * **Range:** Standard melee reaches arm's length. Ranged weapons reliably strike across a room or street; long-range shots impose **Disadvantage**.
-* **Ammo:** Track ammo only when you roll a **Near Miss** or **Critical Failure** (out of charge, jammed, or down to your last clip).
+* **Ammo:** Track ammo only when you roll a **Success with a Cost** or **Critical Failure** (out of charge, jammed, or down to your last clip).
 
 ---
 
-## Armor
+## Armour
 
 | Tier | Soak | Fantasy | Modern / Cyberpunk | Space Opera |
 |---|---|---|---|---|
@@ -323,13 +347,13 @@ New characters begin with **one Standard weapon**, **one suit of Standard armor*
 | **Standard** | `2` | Leather, chain shirt | Kevlar vest, lined jacket | Flak vest, light carapace |
 | **Heavy** | `4` | Plate mail, tower shield | Riot rig, ballistic plate | Vacuum shell, combat rig |
 
-Heavy armor grants **Disadvantage** on **Stealth** and **Athletics** checks involving swimming, sprinting, or delicate climbing.
+Heavy armour grants **Disadvantage** on **Stealth** and **Athletics** checks involving swimming, sprinting, or delicate climbing.
 
 ---
 
 ## Useful Kits (Cost Tier 1)
 
-* **Field Kit:** Bandages, splints, and stims. Grants **Advantage** on **Science** checks to stabilize a **Dying** character.
+* **Field Kit:** Bandages, splints, and stims. Grants **Advantage** on **Science** checks to stabilise a **Dying** character.
 * **Tech Kit:** Multitool, drivers, and patches. Required to attempt **Mechanics** or **Computers** tasks without **Disadvantage**.
 * **Survival Pack:** Rope, flare, water filter, and shelter tarp. Covers one week of travel in harsh terrain.
 
@@ -337,43 +361,49 @@ Heavy armor grants **Disadvantage** on **Stealth** and **Athletics** checks invo
 
 Every adversary fits on a single line. Use **HT** as its damage pool before spilling into **STR** or **DEX** (or simply drop minor foes at **HT 0** to keep big fights fast).
 
-**Key:** `HT` Health | `Def` Defense TN | `Atk` Attack bonus | `Dmg` Damage | `Soak` Armor | `Edge` Special note
+**Key:** `HT` Health | `Def` Defence TN | `Atk` Attack bonus | `Dmg` Damage | `Soak` Armour | `Edge` Special note
 
 ---
 
 ## Classic Fantasy
 
-* **Bandit / Guard:** HT 9 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Travels in pairs; flees at half HT.*
-* **Dark Cultist:** HT 8 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *WILL 10; casts minor hex (TN 12).*
-* **Goblin Skirmisher:** HT 6 | Def 12 | Atk +1 | Dmg 1d6 | Soak 0 | *Advantage when flanking in packs.*
-* **Ogre Brute:** HT 16 | Def 9 | Atk +3 | Dmg 2d6 | Soak 2 | *Slow; Disadvantage on DEX checks.*
-* **Skeleton Warrior:** HT 8 | Def 12 | Atk +1 | Dmg 1d6 | Soak 2 | *Ignores fear, poison, and WILL attacks.*
-* **Wolf / Dire Hound:** HT 8 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Knocks target prone on Critical Success.*
-* **Young Dragon:** HT 24 | Def 15 | Atk +4 | Dmg 2d6 | Soak 4 | *Flies; breath weapon hits a zone for 2d6.*
+| | | | | | | |
+|---|---|---|---|---|---|---|
+| **Bandit / Guard**    | HT 9  | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Travels in pairs; flees at half HT.* |
+| **Dark Cultist**      | HT 8  | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *WILL 10; casts minor hex (TN 12).* |
+| **Dragon, Young**     | HT 24 | Def 15 | Atk +4 | Dmg 2d6 | Soak 4 | *Flies; breath weapon hits a zone for 2d6.* |
+| **Goblin Skirmisher** | HT 6  | Def 12 | Atk +1 | Dmg 1d6 | Soak 0 | *Advantage when flanking in packs.* |
+| **Ogre Brute**        | HT 16 | Def 9  | Atk +3 | Dmg 2d6 | Soak 2 | *Slow; Disadvantage on DEX checks.* |
+| **Skeleton Warrior**  | HT 8  | Def 12 | Atk +1 | Dmg 1d6 | Soak 2 | *Ignores fear, poison, and WILL attacks.* |
+| **Wolf / Dire Hound** | HT 8  | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Knocks target prone on Critical Success.* |
 
 ---
 
 ## Modern Supernatural / Cyberpunk
 
-* **Corporate Security:** HT 10 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Carries comm-link; calls backup on Turn 2.*
-* **Cybersoldier:** HT 14 | Def 15 | Atk +3 | Dmg 2d6 | Soak 4 | *Ignore first 1 point of recoil/cover penalty.*
-* **Netrunner / Hacker:** HT 7 | Def 12 | Atk +1 | Dmg 1d3 | Soak 0 | *Computers +3; attacks gear/drones via TN 12.*
-* **Security Drone:** HT 6 | Def 15 | Atk +2 | Dmg 1d6 | Soak 2 | *Hovering; immune to fear and toxin.*
-* **Shadow Horror:** HT 16 | Def 15 | Atk +3 | Dmg 1d6 | Soak 2 | *Attacks WILL instead of HT in dim light.*
-* **Street Thug:** HT 8 | Def 12 | Atk +1 | Dmg 1d6 | Soak 0 | *Backs down if outnumbered or wounded.*
-* **Vampire Thrall:** HT 12 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Heals 1d3 HT when dealing real damage.*
+| | | | | | | |
+|---|---|---|---|---|---|---|
+| **Corporate Security** | HT 10 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Carries comm-link; calls backup on Turn 2.* |
+| **Cybersoldier**       | HT 14 | Def 15 | Atk +3 | Dmg 2d6 | Soak 4 | *Ignore first 1 point of recoil/cover penalty.* |
+| **Netrunner / Hacker** | HT 7  | Def 12 | Atk +1 | Dmg 1d3 | Soak 0 | *Computers +3; attacks gear/drones via TN 12.* |
+| **Security Drone**     | HT 6  | Def 15 | Atk +2 | Dmg 1d6 | Soak 2 | *Hovering; immune to fear and toxin.* |
+| **Shadow Horror**      | HT 16 | Def 15 | Atk +3 | Dmg 1d6 | Soak 2 | *Attacks WILL instead of HT in dim light.* |
+| **Street Thug**        | HT 8  | Def 12 | Atk +1 | Dmg 1d6 | Soak 0 | *Backs down if outnumbered or wounded.* |
+| **Vampire Thrall**     | HT 12 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Heals 1d3 HT when dealing real damage.* |
 
 ---
 
 ## Space Opera
 
-* **Bounty Hunter:** HT 13 | Def 15 | Atk +3 | Dmg 2d6 | Soak 2 | *Carries one trap, tether, or flash gadget.*
-* **Combat Droid:** HT 12 | Def 12 | Atk +2 | Dmg 1d6 | Soak 4 | *Immune to toxin, vacuum, and fear.*
-* **Hull-Breacher Beast:** HT 16 | Def 12 | Atk +3 | Dmg 2d6 | Soak 2 | *Clings to bulkheads; immune to vacuum.*
-* **Psionic Enforcer:** HT 12 | Def 15 | Atk +3 | Dmg 1d6 | Soak 2 | *WILL 14; pushes telekinetic blasts (TN 12).*
-* **Scoundrel / Smuggler:** HT 9 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Always has a bolt-hole or bribe ready.*
-* **Station Trooper:** HT 9 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Fires in squads; +1 Atk per ally aiding.*
-* **Void Corsair:** HT 11 | Def 12 | Atk +3 | Dmg 1d6 | Soak 2 | *Pilot +2; fights cleanly in zero-G.*
+| | | | | | | |
+|---|---|---|---|---|---|---|
+| **Bounty Hunter**        | HT 13 | Def 15 | Atk +3 | Dmg 2d6 | Soak 2 | *Carries one trap, tether, or flash gadget.* |
+| **Combat Droid**         | HT 12 | Def 12 | Atk +2 | Dmg 1d6 | Soak 4 | *Immune to toxin, vacuum, and fear.* |
+| **Hull-Breacher Beast**  | HT 16 | Def 12 | Atk +3 | Dmg 2d6 | Soak 2 | *Clings to bulkheads; immune to vacuum.* |
+| **Psionic Enforcer**     | HT 12 | Def 15 | Atk +3 | Dmg 1d6 | Soak 2 | *WILL 14; pushes telekinetic blasts (TN 12).* |
+| **Scoundrel / Smuggler** | HT 9  | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Always has a bolt-hole or bribe ready.* |
+| **Station Trooper**      | HT 9  | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Fires in squads; +1 Atk per ally aiding.* |
+| **Void Corsair**         | HT 11 | Def 12 | Atk +3 | Dmg 1d6 | Soak 2 | *Pilot +2; fights cleanly in zero-G.* |
 
 # Running the Game
 
@@ -393,9 +423,9 @@ When in doubt, start at **TN 12**.
 
 ## Pacing and Encounters
 
-* **Keep scenes punchy.** A tense negotiation or skirmish usually shines in 3–5 rounds. When an enemy group loses its leader or drops below half **HT**, have the survivors flee, bargain, or surrender unless they are mindless.
-* **Use the Near Miss to push forward.** Treat a 1–2 point miss as *"yes, and now..."* - the lock opens, but a patrol turns the corner; the blaster hits, but the power pack runs dry.
-* **Build threats on the fly.** Need an unlisted foe? Pick a rough **HT** (`6` weak, `10` solid, `16` tough), set **Def 12** (`15` for agile or armored), give **Atk +2**, **Dmg 1d6** (or **2d6** for brutes), and add **one sentence** for what makes it memorable.
+* **Keep scenes punchy.** A tense negotiation or skirmish usually shines in 3-5 rounds. When an enemy group loses its leader or drops below half **HT**, have the survivors flee, bargain, or surrender unless they are mindless.
+* **Use Success with a Cost to push forward.** Treat a 1-2 point miss as *"yes, and now..."* - the lock opens, but a patrol turns the corner; the blaster hits, but the power pack runs dry.
+* **Build threats on the fly.** Need an unlisted foe? Pick a rough **HT** (`6` weak, `10` solid, `16` tough), set **Def 12** (`15` for agile or armoured), give **Atk +2**, **Dmg 1d6** (or **2d6** for brutes), and add **one sentence** for what makes it memorable.
 
 ---
 
@@ -421,8 +451,8 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
 * **Beats:**
   1. **The Wellhead:** Lower into damp cisterns (**STR or DEX + Athletics, TN 9**). A broken rope and fresh scrape marks lead to a cracked masonry archway.
   2. **The Flooded Vault:** Waist-deep water hides a loose grate and **3 Skeleton Warriors**. A **Perception (TN 12)** check spots dry chalk wards keeping the inner seal shut.
-  3. **The Bell Chamber:** A **Dark Cultist** is ringing a bronze relic tied to the dead. Break the ritual with **Arcana**, **Mechanics**, or **Combat** before the water rises.
-* **Twist:** The cultist isn't waking a monster—they are keeping something *older* asleep, and the miners are trapped inside a protective circle.
+  3. **The Bell Chamber:** A **Dark Cultist** is ringing a bronze relic tied to the dead. Break the ritual with **Powers (Arcana)**, **Mechanics**, or **Combat, Melee** before the water rises.
+* **Twist:** The cultist isn't waking a monster; they are keeping something *older* asleep, and the miners are trapped inside a protective circle.
 
 ---
 
@@ -431,7 +461,7 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
 * **Hook:** A panicked courier hands the crew a silver-cased drive in a rain-soaked subway station and vanishes into the crowd right before the power flickers.
 * **Beats:**
   1. **The Concourse:** Two **Corporate Security** operatives sweep the platform. Slip out (**Stealth, TN 12**), spoof the turnstile cams (**Computers, TN 12**), or buy time with **Influence**.
-  2. **The Clinic Basement:** A nervous ripperdoc can crack the drive—if you distract a hovering **Security Drone** patrolling the alley.
+  2. **The Clinic Basement:** A nervous ripperdoc can crack the drive if you distract a hovering **Security Drone** patrolling the alley.
   3. **The Hand-Off:** A **Netrunner** offers Tier 2 pay for the drive on the roof of an abandoned parking garage, backed by **2 Street Thugs**.
 * **Twist:** The drive doesn't hold stolen cash; it holds proof that a downtown tower is quietly harvesting residents' memories through its sleep-aid broadcast.
 
@@ -452,10 +482,10 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
 
 * **Hook:** Someone you trust leaves a sealed crate at your door with a single note: *"Do not let them open this before sunrise."* Before you can ask questions, a knock rattles the frame.
 * **Beats:**
-  1. **The Arrival:** Two strangers (**Bandit/Guard** or **Corporate Security** stats) demand the crate politely—until you say no.
+  1. **The Arrival:** Two strangers (**Bandit / Guard** or **Corporate Security** stats) demand the crate politely until you say no.
   2. **The Chase:** Move the crate through crowded streets, tunnels, or corridors using **Athletics**, **Stealth**, or **Pilot** (**TN 12**).
   3. **The Exchange:** Reach the rendezvous point before dawn, where a rival offers a cleaner way out if you hand it over.
-* **Twist:** The crate is unlocked—and whatever is inside reacts to the first person who speaks the sender's real name.
+* **Twist:** The crate is unlocked, and whatever is inside reacts to the first person who speaks the sender's real name.
 
 # Character Sheet & Quick Reference
 
@@ -467,7 +497,7 @@ Print this page, fill in your sheet, and fold along the dashed line to keep the 
 
 **Name:** _______________________  **Concept / Era:** _______________________  **Array:** [ ] Gritty  [ ] Standard  [ ] Epic
 
-### Stats (3–18 Pools & Current Bonus)
+### Stats (3-18 Pools & Current Bonus)
 
 | Stat | Score | Bonus | Stat | Score | Bonus |
 |---|---|---|---|---|---|
@@ -477,25 +507,25 @@ Print this page, fill in your sheet, and fold along the dashed line to keep the 
 
 *Status:* [ ] Normal  [ ] Down (1 Stat at 0)  [ ] Out / Dying (2 Stats at 0)
 
-### Skills (Rating 0–3)
+### Skills (n/a = -3, 0-3)
 
 * **Combat, Melee:** ___  | **Combat, Ranged:** ___  | **Powers:** ___
-* **Athletics:** ___ | **Computers:** ___ | **Influence:** ___ | **Mechanics:** ___ 
+* **Athletics:** ___ | **Computers:** ___ | **Influence:** ___ | **Mechanics:** ___
 * **Perception:** ___ | **Pilot:** ___  | **Science:** ___ | **Stealth:** ___
 
-### Traits
+### Traits (3 Starting + Milestones)
 
 1. __________________________________________________
 2. __________________________________________________
 3. __________________________________________________
-   __________________________________________________
-   __________________________________________________
+.. __________________________________________________
+.. __________________________________________________
 
-### Gear & Armor
+### Gear & Armour
 
-* **Armor:** _________________________ (Soak: ____)
+* **Armour:** _________________________ (Soak: ____)
 * **Weapons:** _______________________________________ (Dmg: ____)
-* **Kit & Tier 0–3 Gear:** ___________________________
+* **Kit & Tier 0-3 Gear:** ___________________________
 
 ---
 
@@ -503,10 +533,10 @@ Print this page, fill in your sheet, and fold along the dashed line to keep the 
 
 ## Quick-Reference Strip
 
-* **Core Roll:** `3d6 + Stat Bonus + Skill >= TN` | **Adv:** 4d6 drop lowest | **Disadv:** 4d6 drop highest
+* **Core Roll:** `3d6 + Stat Bonus + Skill >= TN` (Untrained `n/a` = `-3`) | **Adv:** 4d6 drop lowest | **Disadv:** 4d6 drop highest
 * **TNs:** 9 Routine | 12 Standard | 15 Hard | 18 Extreme
-* **Results:** TN+5 / 6-6-6 Crit Hit | TN to TN+4 Hit | 1–2 below Near Miss (cost) | 3+ below Miss | 1-1-1 Crit Fail
-* **Stat Bonuses:** 3–5 `-1` | 6–8 `0` | 9–11 `+1` | 12–14 `+2` | 15–17 `+3` | 18+ `+4`
-* **Weapons & Armor:** Unarmed `1d3` | Standard `1d6` | Heavy `2d6` | Armor Soak: None `0`, Standard `2`, Heavy `4`
+* **Results:** TN+5 / 6-6-6 Crit Hit | TN to TN+4 Hit | 1-2 below Cost | 3+ below Miss | 1-1-1 Crit Fail
+* **Stat Bonuses:** 3-5 `-2` | 6-8 `-1` | 9-11 `0` | 12-14 `+1` | 15-17 `+2` | 18+ `+3`
+* **Weapons & Armour:** Unarmed `1d3` | Standard `1d6` | Heavy `2d6` | Armour Soak: None `0`, Standard `2`, Heavy `4`
 * **Damage & Rest:** Soak -> **HT** (bruises) -> **STR/DEX** (real) | Short Rest: `1d3 HT` | Long Rest: Full recovery
-* **Powers:** Spend **1 WILL**; Near Miss = catch, Fail = fizzle (WILL spent), 1-1-1 = `1d3` extra **WILL**
+* **Powers:** Spend **1 WILL**; Cost = catch, Miss = fizzle (WILL spent), 1-1-1 = `1d3` extra **WILL**
