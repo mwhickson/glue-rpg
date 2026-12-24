@@ -542,7 +542,7 @@ Print this page, fill in your sheet, and fold along the dashed line to keep the 
 
 ---
 
-- - - - - - - - - - - - - - - - - - - - **FOLD HERE** - - - - - - - - - - - - - - - - - - - -
+_______________________________________ **FOLD HERE** _______________________________________
 
 ## Quick-Reference Strip
 
