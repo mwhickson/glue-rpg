@@ -1,4 +1,27 @@
+/* Control page size, margins, and page numbers */
+@page {
+  size: letter; /* or A4 */
+  margin: 0.75in;
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-size: 9pt;
+    color: #666;
+  }
+}
+
+/* Standard typography and layout */
 body {
-    font-family: sans-serif;
-    font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #222;
+}
+
+/* Prevent headings or code blocks from splitting awkwardly across pages */
+h1, h2, h3 {
+  break-after: avoid;
+}
+
+pre, blockquote, table {
+  break-inside: avoid;
 }

@@ -32,7 +32,7 @@ pdf: odt
 # 		--css=style.css \
 # 		-o $(PDF)
 
-	weasyprint $(HTML) $(PDF) -s $(CSS)
+	weasyprint $(HTML) $(PDF) -s $(CSS) --encoding utf-8
 
 clean:
 	rm -f $(ODT) $(HTML) $(PDF)
