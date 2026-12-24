@@ -20,7 +20,16 @@ html: $(SRC)
 		-o $(HTML)
 
 pdf: odt
-	libreoffice --headless --convert-to pdf $(ODT)
+# 	libreoffice --headless --convert-to pdf $(ODT)
+
+# 	pandoc $(SRC) \
+# 		--pdf-engine=xelatex \
+# 		-o $(PDF)
+
+	pandoc $(HTML) \
+		--pdf-engine=weasyprint \
+		--css=style.css \
+		-o $(PDF)
 
 clean:
 	rm -f $(ODT) $(HTML) $(PDF)
