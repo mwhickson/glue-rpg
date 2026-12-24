@@ -20,7 +20,7 @@ html: $(SRC)
 		-f markdown-tex_math_dollars \
 		-o $(HTML)
 
-pdf: odt
+pdf: html
 # 	libreoffice --headless --convert-to pdf $(ODT)
 
 # 	pandoc $(SRC) \

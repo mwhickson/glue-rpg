@@ -1,27 +1,114 @@
-/* Control page size, margins, and page numbers */
 @page {
-  size: letter; /* or A4 */
-  margin: 0.75in;
+  size: letter;
+  margin: 0.55in 0.6in 0.65in 0.6in;
+  @top-right {
+    content: "GLUE";
+    font-size: 8pt;
+    color: #666;
+  }
   @bottom-right {
     content: "Page " counter(page) " of " counter(pages);
-    font-size: 9pt;
+    font-size: 8.5pt;
     color: #666;
   }
 }
 
-/* Standard typography and layout */
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  font-size: 11pt;
-  line-height: 1.5;
-  color: #222;
+@page :first {
+  @top-right { content: none; }
+  @bottom-right { content: none; }
 }
 
-/* Prevent headings or code blocks from splitting awkwardly across pages */
-h1, h2, h3 {
+body {
+  font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.38;
+  color: #1f2328;
+}
+
+/* Cover / major section pacing */
+h1 {
+  font-size: 16pt;
+  margin: 0 0 0.4rem 0;
+  break-before: page;
+  page-break-before: always;
   break-after: avoid;
 }
 
-pre, blockquote, table {
+h1#glue {
+  break-before: avoid;
+  page-break-before: avoid;
+  font-size: 28pt;
+  letter-spacing: 0.04em;
+}
+
+h2, h3 {
+  break-after: avoid;
+  margin-top: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #d0d7de;
+  margin: 0.65rem 0;
+}
+
+code {
+  font-family: "Liberation Mono", "DejaVu Sans Mono", monospace;
+  font-size: 0.88em;
+  background: #f3f4f6;
+  padding: 0.05em 0.25em;
+  border-radius: 2px;
+}
+
+/* Tables: reclaim width from Pandoc's even colgroups */
+table {
+  width: 100% !important;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 8.5pt;
+  margin: 0.4rem 0 0.7rem 0;
+}
+
+th, td {
+  border-bottom: 1px solid #d8dee4;
+  padding: 0.25rem 0.35rem;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tr {
+  break-inside: avoid;
+}
+
+/* Bestiary 7-column override (Adversary, HT, Def, Atk, Dmg, Soak, Notes) */
+h2#classic-fantasy + table th:nth-child(1),
+h2#classic-fantasy + table td:nth-child(1),
+h2#modern-supernatural-cyberpunk + table th:nth-child(1),
+h2#modern-supernatural-cyberpunk + table td:nth-child(1),
+h2#space-opera + table th:nth-child(1),
+h2#space-opera + table td:nth-child(1) { width: 20%; }
+
+h2#classic-fantasy + table th:nth-child(n+2):nth-child(-n+6),
+h2#classic-fantasy + table td:nth-child(n+2):nth-child(-n+6),
+h2#modern-supernatural-cyberpunk + table th:nth-child(n+2):nth-child(-n+6),
+h2#modern-supernatural-cyberpunk + table td:nth-child(n+2):nth-child(-n+6),
+h2#space-opera + table th:nth-child(n+2):nth-child(-n+6),
+h2#space-opera + table td:nth-child(n+2):nth-child(-n+6) { width: 7%; text-align: center; }
+
+h2#classic-fantasy + table th:nth-child(7),
+h2#classic-fantasy + table td:nth-child(7),
+h2#modern-supernatural-cyberpunk + table th:nth-child(7),
+h2#modern-supernatural-cyberpunk + table td:nth-child(7),
+h2#space-opera + table th:nth-child(7),
+h2#space-opera + table td:nth-child(7) { width: 45%; }
+
+/* Keep compact callouts/blocks intact */
+blockquote, .sheet-block {
   break-inside: avoid;
 }
