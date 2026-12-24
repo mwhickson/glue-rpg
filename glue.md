@@ -2,7 +2,7 @@
 
 **Generic Lightweight Universal Engine**
 
-A Ten-Page Tabletop Roleplaying Game
+A Short Tabletop Roleplaying Game
 
 3d6 Resolution  |  Six Stats (3–18)  |  Simple Skills  |  Unified Powers
 
@@ -151,11 +151,12 @@ Every character starts with **three Traits** (brief keywords that define your ba
 3. **Rule-Changer:** Gain Advantage (or Disadvantage) on a narrow situation, or ignore a common penalty.
 
 **Examples:**
-* *Starport Rat* - `+1` to Influence rolls when dealing with crews or merchants.
-* *Old Knee Injury* - `-2` to Athletics rolls involving long sprints or heavy climbs.
-* *Night-Adapted* - Ignore Disadvantage from dim light or darkness.
-* *Iron Nerves* - Advantage on WILL rolls to resist fear or intimidation.
-* *Heavy-Gravity Born* - `+1` to STR checks involving lifting or bracing.
+
+- *Starport Rat* : `+1` to Influence rolls when dealing with crews or merchants.
+- *Old Knee Injury* : `-2` to Athletics rolls involving long sprints or heavy climbs.
+- *Night-Adapted* : Ignore Disadvantage from dim light or darkness.
+- *Iron Nerves* : Advantage on WILL rolls to resist fear or intimidation.
+- *Heavy-Gravity Born* : `+1` to STR checks involving lifting or bracing.
 
 # Skills
 
