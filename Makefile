@@ -1,11 +1,12 @@
 SRC      = glue.md
 ODT      = glue.odt
+HTML     = glue.html
 PDF      = glue.pdf
 REF_ODT  = reference.odt   # Optional: your custom US Letter template
 
-.PHONY: all odt pdf clean
+.PHONY: all odt html pdf clean
 
-all: odt pdf
+all: odt html pdf
 
 odt: $(SRC)
 	pandoc $(SRC) \
@@ -13,8 +14,13 @@ odt: $(SRC)
 		-f markdown-tex_math_dollars \
 		-o $(ODT)
 
+html: $(SRC)
+	pandoc $(SRC) \
+		-f markdown-tex_math_dollars \
+		-o $(HTML)
+
 pdf: odt
 	libreoffice --headless --convert-to pdf $(ODT)
 
 clean:
-	rm -f $(ODT) $(PDF)
+	rm -f $(ODT) $(HTML) $(PDF)
