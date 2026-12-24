@@ -1,6 +1,7 @@
 SRC      = glue.md
 ODT      = glue.odt
 HTML     = glue.html
+CSS      = style.css
 PDF      = glue.pdf
 REF_ODT  = reference.odt   # Optional: your custom US Letter template
 
@@ -26,10 +27,12 @@ pdf: odt
 # 		--pdf-engine=xelatex \
 # 		-o $(PDF)
 
-	pandoc $(HTML) \
-		--pdf-engine=weasyprint \
-		--css=style.css \
-		-o $(PDF)
+# 	pandoc $(HTML) \
+# 		--pdf-engine=weasyprint \
+# 		--css=style.css \
+# 		-o $(PDF)
+
+	weasyprint $(HTML) $(PDF) -s $(CSS)
 
 clean:
 	rm -f $(ODT) $(HTML) $(PDF)
