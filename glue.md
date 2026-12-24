@@ -10,8 +10,6 @@ Fantasy  |  Modern & Cyberpunk  |  Space Opera  |  Agnostic Starters
 
 CC0 1.0 Universal — Public Domain
 
-<div style="page-break-after: always;"></div>
-
 # GLUE (Generic Lightweight Universal Engine) RPG
 
 GLUE is a tabletop role-playing game (RPG).
@@ -91,8 +89,6 @@ This product utilised AI during its development.
 
 This work is released into the public domain under **CC0 1.0 Universal**. You are free to copy, modify, distribute, and perform the work, even for commercial purposes, without asking permission.
 
-<div style="page-break-after: always;"></div>
-
 # Character Creation
 
 Building a character is quick and easy!
@@ -161,8 +157,6 @@ Every character starts with **three Traits** (brief keywords that define your ba
 * *Iron Nerves* - Advantage on WILL rolls to resist fear or intimidation.
 * *Heavy-Gravity Born* - `+1` to STR checks involving lifting or bracing.
 
-<div style="page-break-after: always;"></div>
-
 # Skills
 
 **Skills** represent training, experience, and practical know-how. They are kept broad on purpose so a short list covers fantasy, modern supernatural or cyberpunk, and space opera.
@@ -215,8 +209,6 @@ Skills are never locked to a single Stat. The GM pairs whichever Stat and Skill 
 | Outrun a collapsing corridor | **HT + Athletics** or **DEX + Athletics** |
 | Trace a signal through a relay | **INT + Computers** |
 | Quietly pickpocket a keycard | **DEX + Stealth** |
-
-<div style="page-break-after: always;"></div>
 
 # Action, Combat, and Damage
 
@@ -284,8 +276,6 @@ Subtract the target's **Armour Soak** from the weapon's damage roll. If any dama
 
 *`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
 
-<div style="page-break-after: always;"></div>
-
 # Powers
 
 Magic, psionics, and integrated cyberware all run through one rule set called **Powers**. Whether you call it spellcraft, telepathy, or cybernetics, the math stays the same.
@@ -326,8 +316,6 @@ If your **WILL** is already **0**, you cannot push a Power without first catchin
 * **Fantasy:** Incantations (Arcana), talismans, and patron pacts.
 * **Modern / Cyberpunk:** Wetware bursts, signal ghosts, and black-market implants.
 * **Space Opera:** Psionic disciplines, harmonic drives, and shipboard conduits.
-
-<div style="page-break-after: always;"></div>
 
 # Gear and Economy
 
@@ -381,8 +369,6 @@ Heavy armour grants **Disadvantage** on **Stealth** and **Athletics** checks inv
 * **Tech Kit:** Multitool, drivers, and patches. Required to attempt **Mechanics** or **Computers** tasks without **Disadvantage**.
 * **Survival Pack:** Rope, flare, water filter, and shelter tarp. Covers one week of travel in harsh terrain.
 
-<div style="page-break-after: always;"></div>
-
 # Bestiary
 
 Every adversary fits on a single line. Use **HT** as its damage pool before spilling into **STR** or **DEX** (or simply drop minor foes at **HT 0** to keep big fights fast).
@@ -395,13 +381,13 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 
 | Adversary | HT | Def | Atk | Dmg | Soak | Notes |
 |---|---|---|---|---|---|---|
-| **Bandit / Guard** | HT 9 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Travels in pairs; flees at half HT.* |
-| **Dark Cultist** | HT 8 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *WILL 10; casts minor hex (TN 12).* |
-| **Dragon, Young** | HT 24 | Def 15 | Atk +4 | Dmg 2d6 | Soak 4 | *Flies; breath weapon hits a zone for 2d6.* |
-| **Goblin Skirmisher** | HT 6 | Def 12 | Atk +1 | Dmg 1d6 | Soak 0 | *Advantage when flanking in packs.* |
-| **Ogre Brute** | HT 16 | Def 9 | Atk +3 | Dmg 2d6 | Soak 2 | *Slow; Disadvantage on DEX checks.* |
-| **Skeleton Warrior** | HT 8 | Def 12 | Atk +1 | Dmg 1d6 | Soak 2 | *Ignores fear, poison, and WILL attacks.* |
-| **Wolf / Dire Hound** | HT 8 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Knocks target prone on Critical Success.* |
+| **Bandit / Guard** | 9 | 12 | +2 | 1d6 | 2 | *Travels in pairs; flees at half HT.* |
+| **Dark Cultist** | 8 | 12 | +2 | 1d6 | 0 | *WILL 10; casts minor hex (TN 12).* |
+| **Dragon, Young** | 24 | 15 | +4 | 2d6 | 4 | *Flies; breath weapon hits a zone for 2d6.* |
+| **Goblin Skirmisher** | 6 | 12 | +1 | 1d6 | 0 | *Advantage when flanking in packs.* |
+| **Ogre Brute** | 16 | 9 | +3 | 2d6 | 2 | *Slow; Disadvantage on DEX checks.* |
+| **Skeleton Warrior** | 8 | 12 | +1 | 1d6 | 2 | *Ignores fear, poison, and WILL attacks.* |
+| **Wolf / Dire Hound** | 8 | 12 | +2 | 1d6 | 0 | *Knocks target prone on Critical Success.* |
 
 ---
 
@@ -409,13 +395,13 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 
 | Adversary | HT | Def | Atk | Dmg | Soak | Notes |
 |---|---|---|---|---|---|---|
-| **Corporate Security** | HT 10 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Carries comm-link; calls backup on Turn 2.* |
-| **Cybersoldier** | HT 14 | Def 15 | Atk +3 | Dmg 2d6 | Soak 4 | *Ignore first 1 point of recoil/cover penalty.* |
-| **Netrunner / Hacker** | HT 7 | Def 12 | Atk +1 | Dmg 1d3 | Soak 0 | *Computers +3; attacks gear/drones via TN 12.* |
-| **Security Drone** | HT 6 | Def 15 | Atk +2 | Dmg 1d6 | Soak 2 | *Hovering; immune to fear and toxin.* |
-| **Shadow Horror** | HT 16 | Def 15 | Atk +3 | Dmg 1d6 | Soak 2 | *Attacks WILL instead of HT in dim light.* |
-| **Street Thug** | HT 8 | Def 12 | Atk +1 | Dmg 1d6 | Soak 0 | *Backs down if outnumbered or wounded.* |
-| **Vampire Thrall** | HT 12 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Heals 1d3 HT when dealing real damage.* |
+| **Corporate Security** | 10 | 12 | +2 | 1d6 | 2 | *Carries comm-link; calls backup on Turn 2.* |
+| **Cybersoldier** | 14 | 15 | +3 | 2d6 | 4 | *Ignore first 1 point of recoil/cover penalty.* |
+| **Netrunner / Hacker** | 7 | 12 | +1 | 1d3 | 0 | *Computers +3; attacks gear/drones via TN 12.* |
+| **Security Drone** | 6 | 15 | +2 | 1d6 | 2 | *Hovering; immune to fear and toxin.* |
+| **Shadow Horror** | 16 | 15 | +3 | 1d6 | 2 | *Attacks WILL instead of HT in dim light.* |
+| **Street Thug** | 8 | 12 | +1 | 1d6 | 0 | *Backs down if outnumbered or wounded.* |
+| **Vampire Thrall** | 12 | 12 | +2 | 1d6 | 0 | *Heals 1d3 HT when dealing real damage.* |
 
 ---
 
@@ -423,15 +409,13 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 
 | Adversary | HT | Def | Atk | Dmg | Soak | Notes |
 |---|---|---|---|---|---|---|
-| **Bounty Hunter** | HT 13 | Def 15 | Atk +3 | Dmg 2d6 | Soak 2 | *Carries one trap, tether, or flash gadget.* |
-| **Combat Droid** | HT 12 | Def 12 | Atk +2 | Dmg 1d6 | Soak 4 | *Immune to toxin, vacuum, and fear.* |
-| **Hull-Breacher Beast** | HT 16 | Def 12 | Atk +3 | Dmg 2d6 | Soak 2 | *Clings to bulkheads; immune to vacuum.* |
-| **Psionic Enforcer** | HT 12 | Def 15 | Atk +3 | Dmg 1d6 | Soak 2 | *WILL 14; pushes telekinetic blasts (TN 12).* |
-| **Scoundrel / Smuggler** | HT 9 | Def 12 | Atk +2 | Dmg 1d6 | Soak 0 | *Always has a bolt-hole or bribe ready.* |
-| **Station Trooper** | HT 9 | Def 12 | Atk +2 | Dmg 1d6 | Soak 2 | *Fires in squads; +1 Atk per ally aiding.* |
-| **Void Corsair** | HT 11 | Def 12 | Atk +3 | Dmg 1d6 | Soak 2 | *Pilot +2; fights cleanly in zero-G.* |
-
-<div style="page-break-after: always;"></div>
+| **Bounty Hunter** | 13 | 15 | +3 | 2d6 | 2 | *Carries one trap, tether, or flash gadget.* |
+| **Combat Droid** | 12 | 12 | +2 | 1d6 | 4 | *Immune to toxin, vacuum, and fear.* |
+| **Hull-Breacher Beast** | 16 | 12 | +3 | 2d6 | 2 | *Clings to bulkheads; immune to vacuum.* |
+| **Psionic Enforcer** | 12 | 15 | +3 | 1d6 | 2 | *WILL 14; pushes telekinetic blasts (TN 12).* |
+| **Scoundrel / Smuggler** | 9 | 12 | +2 | 1d6 | 0 | *Always has a bolt-hole or bribe ready.* |
+| **Station Trooper** | 9 | 12 | +2 | 1d6 | 2 | *Fires in squads; +1 Atk per ally aiding.* |
+| **Void Corsair** | 11 | 12 | +3 | 1d6 | 2 | *Pilot +2; fights cleanly in zero-G.* |
 
 # Running the Game
 
@@ -439,7 +423,7 @@ Your job as GM is simple: present clear situations, ask how the characters respo
 
 ---
 
-## Dialling the Difficulty
+## Dialing the Difficulty
 
 When in doubt, start at **TN 12**.
 
@@ -466,8 +450,6 @@ There are no experience points to track. Characters grow when the story moves fo
   * Raise one **Skill** by **+1** (maximum **+3**).
   * Add a new **Trait** (with a keyword and one mechanical hook).
   * Raise one **Stat** by **+1** (maximum **18**).
-
-<div style="page-break-after: always;"></div>
 
 # Starter Scenarios
 
@@ -516,8 +498,6 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
   2. **The Chase:** Move the crate through crowded streets, tunnels, or corridors using **Athletics**, **Stealth**, or **Pilot** (**TN 12**).
   3. **The Exchange:** Reach the rendezvous point before dawn, where a rival offers a cleaner way out if you hand it over.
 * **Twist:** The crate is unlocked, and whatever is inside reacts to the first person who speaks the sender's real name.
-
-<div style="page-break-after: always;"></div>
 
 # Character Sheet & Quick Reference
 
@@ -572,8 +552,6 @@ Print this page, fill in your sheet, and fold along the dashed line to keep the 
 * **Weapons & Armour:** Unarmed `1d3` | Standard `1d6` | Heavy `2d6` | Armour Soak: None `0`, Standard `2`, Heavy `4`
 * **Damage & Rest:** Soak -> **HT** (bruises) -> **STR/DEX** (real) | Short Rest: `1d3 HT` | Long Rest: Full recovery
 * **Powers:** Spend **1 WILL**; Cost = catch, Miss = fizzle (WILL spent), 1-1-1 = `1d3` extra **WILL**
-
-<div style="page-break-after: always;"></div>
 
 # Quick Reference
 
