@@ -459,7 +459,7 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
 ### Stats
 
 | Stat | Score / Bonus | Stat | Score / Bonus |
-|---|---|---|---|---|---|
+|---|---|---|---|
 | **STR** |  | **INT**  |  |
 | **DEX** |  | **CHA**  |  |
 | **HT**  |  | **WILL** |  |
