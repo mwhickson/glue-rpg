@@ -23,8 +23,6 @@ GLUE aims to provide a role-playing game experience that:
 - allows play in many different genres
 - keeps both the 'role-playing' and the 'game' in role-playing game
 
----
-
 ## What Do You Need to Play?
 
 To play a game using GLUE, you need:
@@ -33,7 +31,13 @@ To play a game using GLUE, you need:
 - a six-sided die (although four dice for each player is best)
 - paper and something to write with and/or your preferred digital environment
 
----
+## AI Disclaimer
+
+This product utilised AI during its development.
+
+## License
+
+This work is released into the public domain under **CC0 1.0 Universal**. You are free to copy, modify, distribute, and perform the work, even for commercial purposes, without asking permission.
 
 ## Core Mechanic
 
@@ -43,8 +47,6 @@ When the outcome of an action is uncertain and matters to the story, roll **thre
 
 If you have no rank in the relevant Skill, apply the **Untrained** penalty (`-3`) instead of a Skill Level. If no Skill applies to the task at all, add only your **Stat Bonus**. If the GM agrees the task is effortless or impossible, do not roll.
 
----
-
 ## Target Numbers
 
 | TN | Difficulty | Example |
@@ -53,8 +55,6 @@ If you have no rank in the relevant Skill, apply the **Untrained** penalty (`-3`
 | **12** | Standard | Picking a basic lock, hitting a moving target, bluffing a tired guard |
 | **15** | Hard | Jumping a wide chasm, hacking a secure terminal, disarming a live trap |
 | **18** | Extreme | Outrunning an explosion, persuading a sworn enemy, piloting through debris |
-
----
 
 ## Degrees of Success
 
@@ -66,8 +66,6 @@ If you have no rank in the relevant Skill, apply the **Untrained** penalty (`-3`
 | **Success** | TN to TN +4 | You do what you set out to do. |
 | **Critical Success** | TN +5 or higher, or 6-6-6 (triple 6s) | You succeed with flair. Gain extra effect, bonus damage, or a clear advantage on your next move. |
 
----
-
 ## Advantage and Disadvantage
 
 When circumstances clearly favour or hinder your character (high ground, proper tools, darkness, injury), the GM grants **Advantage** or **Disadvantage**.
@@ -76,18 +74,6 @@ When circumstances clearly favour or hinder your character (high ground, proper 
 * **Disadvantage:** Roll **4d6**, drop the **highest** die, and keep the lowest three.
 
 Multiple sources of Advantage or Disadvantage do not stack. If you have both advantage and disadvantage, they cancel each other and you make a normal **3d6** roll.
-
----
-
-## AI Disclaimer
-
-This product utilised AI during its development.
-
----
-
-## License
-
-This work is released into the public domain under **CC0 1.0 Universal**. You are free to copy, modify, distribute, and perform the work, even for commercial purposes, without asking permission.
 
 # Character Creation
 
@@ -100,8 +86,6 @@ Building a character is quick and easy!
 
 You are ready to play!
 
----
-
 ## The Six Stats
 
 Every character has six **Stats** rated from **3 to 18**. They represent your raw capabilities and also act as pools that absorb damage and exertion.
@@ -113,8 +97,6 @@ Every character has six **Stats** rated from **3 to 18**. They represent your ra
 * **Charisma (CHA):** Presence, persuasion, poise, and social instinct.
 * **Will (WILL):** Resolve, focus, mental resilience, and fuel for Powers.
 
----
-
 ## Assigning Stats
 
 Choose one array to match the tone of your campaign and assign each value to a Stat in any order.
@@ -124,8 +106,6 @@ Choose one array to match the tone of your campaign and assign each value to a S
 | **Gritty** | `14, 12, 11, 9, 8, 6` | Grounded survivors; mistakes hurt |
 | **Standard** | `15, 14, 12, 10, 9, 7` | Capable heroes and adventurers |
 | **Epic** | `17, 15, 14, 12, 11, 9` | Larger-than-life protagonists |
-
----
 
 ## Stat Bonus Table
 
@@ -139,8 +119,6 @@ Your Stat's current value sets the **Stat Bonus** added to your rolls. If damage
 | **12-14** | `+1` | Sharp and seasoned |
 | **15-17** | `+2` | Peak human potential |
 | **18+** | `+3` | Exceptional or augmented |
-
----
 
 ## Traits
 
@@ -162,8 +140,6 @@ Every character starts with **three Traits** (brief keywords that define your ba
 
 **Skills** represent training, experience, and practical know-how. They are kept broad on purpose so a short list covers fantasy, modern supernatural or cyberpunk, and space opera.
 
----
-
 ## Skill Ranks
 
 New characters begin with **6 skill points** to spend (or **4** for Gritty, **8** for Epic). You may spend at most 2 points on a single Skill during creation.
@@ -176,8 +152,6 @@ New characters begin with **6 skill points** to spend (or **4** for Gritty, **8*
 | **2** | `+2` | Veteran; reliable in tough spots |
 | **3** | `+3` | Expert; among the best in your field |
 
----
-
 ## Skill List
 
 * **Athletics** - Climbing, jumping, swimming, sprinting, dodging, and holding on.
@@ -188,11 +162,9 @@ New characters begin with **6 skill points** to spend (or **4** for Gritty, **8*
 * **Mechanics** - Repairing engines, picking physical locks, disarming traps, and jury-rigging gear.
 * **Perception** - Spotting hidden details, tracking, listening at doors, and sizing up an ambush.
 * **Pilot** - Riding mounts, driving ground vehicles, flying shuttles, and navigating starships.
-* **Powers** *(Cybernetics, Magic, Psionics)* - Channeling magic, psionics, or integrated cyberware; reading occult signs and anomalies.
+* **Powers** - Channeling magic, psionics, or integrated cyberware; reading occult signs and anomalies.
 * **Science** - Medicine, field triage, chemistry, biology, history, and planetary or arcane lore.
 * **Stealth** - Moving quietly, hiding in shadows, sleight of hand, and slipping restraints.
-
----
 
 ## Mix-and-Match Pairings
 
@@ -217,15 +189,11 @@ Combat uses the same **3d6** engine as everything else.
 
 Keep scenes moving: declare intent, resolve the roll, apply soak and spillover, and hand the spotlight to the next threat.
 
----
-
 ## Initiative and Turns
 
 At the start of combat, roll **3d6 + DEX Bonus** (or **Perception** if ambushing) to set turn order. Ties go to the higher **DEX** score, then action occurs simultaneously.
 
 On your turn, take **one major action** (attack, activate a Power, sprint, administer aid, manipulate a complex mechanism) and **one minor action** (step into cover, draw gear, stand up, speak a short warning).
-
----
 
 ## Attack Rolls
 
@@ -239,8 +207,6 @@ Make a **Combat** roll against the target's **Defense TN**
 * **Ranged:** `3d6 + DEX Bonus + Combat, Ranged`
 
 Use the **Degrees of Success** from the Core Mechanic. A **Near Miss** (Success with a Cost) still grazes or forces the target back, but costs ammo, position, or leaves you open.
-
----
 
 ## Weapons and Armour
 
@@ -258,8 +224,6 @@ Use the **Degrees of Success** from the Core Mechanic. A **Near Miss** (Success 
 | **Standard** | `2` | Leather, kevlar vest, light carapace |
 | **Heavy** | `4` | Plate mail, riot rig, powered shell |
 
----
-
 ## Damage, Soak, and Spillover
 
 Subtract the target's **Armour Soak** from the weapon's damage roll. If any damage remains, apply it in layers:
@@ -267,8 +231,6 @@ Subtract the target's **Armour Soak** from the weapon's damage roll. If any dama
 1. **Superficial Damage (HT):** Armour and grit absorb the worst of it, so remaining damage first reduces **HT**. An **HT** drop represents bruises, scrapes, becoming winded or shaky.
 2. **Real Damage (STR or DEX):** Once **HT** reaches **0**, extra damage spills into **STR** (blunt trauma, broken ribs) or **DEX** (limping, impaired limbs). The attacker or GM picks which physical Stat takes the hit.
 3. **Down and Out:** Any Stat at **0** leaves you **Down** (unable to stand or act effectively). If **two Stats** reach **0**, you are **Out / Dying** and need immediate stabilization.
-
----
 
 ## Recovery
 
@@ -280,8 +242,6 @@ Subtract the target's **Armour Soak** from the weapon's damage roll. If any dama
 # Powers
 
 Magic, psionics, and integrated cyberware all run through one rule set called **Powers**. Whether you call it spellcraft, telepathy, or cybernetics, the math stays the same.
-
----
 
 ## Invoking a Power
 
@@ -296,8 +256,6 @@ Declare the effect and spend **1 WILL** to push it through. Roll **3d6 + WILL Bo
 
 If your **WILL** is already **0**, you cannot push a Power without first catching your breath on a rest.
 
----
-
 ## Outcomes and Cost
 
 | Outcome | Roll | Description |
@@ -310,8 +268,6 @@ If your **WILL** is already **0**, you cannot push a Power without first catchin
 
 *`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
 
----
-
 ## Genre Skins
 
 * **Fantasy:** Incantations (Arcana), talismans, and patron pacts.
@@ -321,8 +277,6 @@ If your **WILL** is already **0**, you cannot push a Power without first catchin
 # Gear and Economy
 
 Equipment uses broad **Cost Tiers** instead of itemized currency lists. Whether you spend silver coins, street scrip, or starport credits, the tier tells you how hard an item is to acquire.
-
----
 
 ## Cost Tiers
 
@@ -334,8 +288,6 @@ Equipment uses broad **Cost Tiers** instead of itemized currency lists. Whether 
 | **3** | **Restricted** | Military ordnance, starship module, prototype implant, relic |
 
 New characters begin with **one Standard weapon**, **one suit of Standard armour**, **three Trivial items**, and **one Tier 1 tool** suited to their highest Skill.
-
----
 
 ## Weapons
 
@@ -350,8 +302,6 @@ New characters begin with **one Standard weapon**, **one suit of Standard armour
 * **Range:** Standard melee reaches arm's length. Ranged weapons reliably strike across a room or street; long-range shots impose **Disadvantage**.
 * **Ammo:** Track ammo only when you roll a **Success with a Cost** or **Critical Failure** (out of charge, jammed, or down to your last clip).
 
----
-
 ## Armour
 
 | Tier | Soak | Fantasy | Modern / Cyberpunk | Space Opera |
@@ -361,8 +311,6 @@ New characters begin with **one Standard weapon**, **one suit of Standard armour
 | **Heavy** | `4` | Plate mail, tower shield | Riot rig, ballistic plate | Vacuum shell, combat rig |
 
 Heavy armour grants **Disadvantage** on **Stealth** and **Athletics** checks involving swimming, sprinting, or delicate climbing.
-
----
 
 ## Useful Kits (Cost Tier 1)
 
@@ -376,8 +324,6 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 
 **Key:** `HT` Health | `Def` Defence TN | `Atk` Attack bonus | `Dmg` Damage | `Soak` Armour | `Notes` Special note
 
----
-
 ## Classic Fantasy
 
 | Adversary | HT | Def | Atk | Dmg | Soak | Notes |
@@ -390,8 +336,6 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 | **Skeleton Warrior** | 8 | 12 | +1 | 1d6 | 2 | *Ignores fear, poison, and WILL attacks.* |
 | **Wolf / Dire Hound** | 8 | 12 | +2 | 1d6 | 0 | *Knocks target prone on Critical Success.* |
 
----
-
 ## Modern Supernatural / Cyberpunk
 
 | Adversary | HT | Def | Atk | Dmg | Soak | Notes |
@@ -403,8 +347,6 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 | **Shadow Horror** | 16 | 15 | +3 | 1d6 | 2 | *Attacks WILL instead of HT in dim light.* |
 | **Street Thug** | 8 | 12 | +1 | 1d6 | 0 | *Backs down if outnumbered or wounded.* |
 | **Vampire Thrall** | 12 | 12 | +2 | 1d6 | 0 | *Heals 1d3 HT when dealing real damage.* |
-
----
 
 ## Space Opera
 
@@ -422,8 +364,6 @@ Every adversary fits on a single line. Use **HT** as its damage pool before spil
 
 Your job as GM is simple: present clear situations, ask how the characters respond, call for a roll only when failure is interesting, and keep the pace moving.
 
----
-
 ## Dialing the Difficulty
 
 When in doubt, start at **TN 12**.
@@ -432,15 +372,11 @@ When in doubt, start at **TN 12**.
 * **Use Advantage, not modifier math.** Rather than juggling situational `+1`s and `-2`s, grant **Advantage** for clever setups, good tools, or surprise, and **Disadvantage** for darkness, haste, or poor leverage.
 * **Roll less.** If a character has time, tools, and no pressure, let them succeed. Save the dice for moments where a **Success with a Cost** or **Failure** changes the scene.
 
----
-
 ## Pacing and Encounters
 
 * **Keep scenes punchy.** A tense negotiation or skirmish usually shines in 3-5 rounds. When an enemy group loses its leader or drops below half **HT**, have the survivors flee, bargain, or surrender unless they are mindless.
 * **Use Success with a Cost to push forward.** Treat a 1-2 point miss as *"yes, and now..."*: the lock opens, but a patrol turns the corner; the blaster hits, but the power pack runs dry.
 * **Build threats on the fly.** Need an unlisted foe? Pick a rough **HT** (`6` weak, `10` solid, `16` tough), set **Def 12** (`15` for agile or armoured), give **Atk +2**, **Dmg 1d6** (or **2d6** for brutes), and add **one sentence** for what makes it memorable.
-
----
 
 ## Milestone Advancement
 
@@ -456,8 +392,6 @@ There are no experience points to track. Characters grow when the story moves fo
 
 Pick one setup below to launch your first session. Each scenario gives a **Hook**, **Three Beats**, and a **Twist** you can adapt on the fly.
 
----
-
 ## 1. Fantasy: The Bell Beneath Redstone
 
 * **Hook:** Every dusk, a buried bell tolls beneath the village well. Two miners went down to silence it and never came back up.
@@ -466,8 +400,6 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
   2. **The Flooded Vault:** Waist-deep water hides a loose grate and **3 Skeleton Warriors**. A **Perception (TN 12)** check spots dry chalk wards keeping the inner seal shut.
   3. **The Bell Chamber:** A **Dark Cultist** is ringing a bronze relic tied to the dead. Break the ritual with **Powers (Arcana)**, **Mechanics**, or **Combat, Melee** before the water rises.
 * **Twist:** The cultist isn't waking a monster; they are keeping something *older* asleep, and the miners are trapped inside a protective circle.
-
----
 
 ## 2. Modern / Cyberpunk: Dead Drop on Line 4
 
@@ -478,8 +410,6 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
   3. **The Hand-Off:** A **Netrunner** offers Tier 2 pay for the drive on the roof of an abandoned parking garage, backed by **2 Street Thugs**.
 * **Twist:** The drive doesn't hold stolen cash; it holds proof that a downtown tower is quietly harvesting residents' memories through its sleep-aid broadcast.
 
----
-
 ## 3. Space Opera: Drift on Station Nine
 
 * **Hook:** Your ship drops out of transit to find a quiet relay station tumbling slowly toward a gas giant. Only one docking clamp answers the hail.
@@ -488,8 +418,6 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
   2. **Operations Deck:** Restore auxiliary power (**Mechanics or Computers, TN 12**) while avoiding or fighting **2 Combat Droids** stuck in lockdown mode.
   3. **The Cargo Bay:** A **Void Corsair** crew has rigged the beacon to lure salvage ships. Negotiate, sabotage their thruster pack, or fight for the control room.
 * **Twist:** The station isn't abandoned; a lone stowaway **Psionic Enforcer** is holding the life-support core together and only trusts someone who refuses to shoot first.
-
----
 
 ## 4. Setting-Agnostic: The Missing Key
 
@@ -503,8 +431,6 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
 # Character Sheet & Quick Reference
 
 Print this page, fill in your sheet, and fold along the dashed line to keep the core table strip facing the table.
-
----
 
 ## Character Sheet (Half-Page)
 
@@ -539,8 +465,6 @@ Print this page, fill in your sheet, and fold along the dashed line to keep the 
 * **Armour:** _________________________ (Soak: ____)
 * **Weapons:** _______________________________________ (Dmg: ____)
 * **Kit & Tier 0-3 Gear:** ___________________________
-
----
 
 _______________________________________ **FOLD HERE** _______________________________________
 
