@@ -21,17 +21,6 @@ html: $(SRC)
 		-o $(HTML)
 
 pdf: html
-# 	libreoffice --headless --convert-to pdf $(ODT)
-
-# 	pandoc $(SRC) \
-# 		--pdf-engine=xelatex \
-# 		-o $(PDF)
-
-# 	pandoc $(HTML) \
-# 		--pdf-engine=weasyprint \
-# 		--css=style.css \
-# 		-o $(PDF)
-
 	weasyprint $(HTML) $(PDF) -s $(CSS) --encoding utf-8
 
 clean:

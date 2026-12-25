@@ -2,12 +2,6 @@
 
 **Generic Lightweight Universal Engine**
 
-A Short Tabletop Roleplaying Game
-
-3d6 Resolution  |  Six Stats (3–18)  |  Simple Skills  |  Unified Powers
-
-Fantasy  |  Modern & Cyberpunk  |  Space Opera  |  Agnostic Starters
-
 CC0 1.0 Universal — Public Domain
 
 # GLUE (Generic Lightweight Universal Engine) RPG
@@ -199,12 +193,15 @@ On your turn, take **one major action** (attack, activate a Power, sprint, admin
 
 Make a **Combat** roll against the target's **Defense TN**
 
-- **12** (default)
-- **15** for heavy cover or a fast/evasive target
-- **9** for a point-blank or distracted foe
+**Melee:** `3d6 + STR Bonus (or DEX Bonus for finesse) + Combat, Melee`
 
-* **Melee:** `3d6 + STR Bonus (or DEX Bonus for finesse) + Combat, Melee`
-* **Ranged:** `3d6 + DEX Bonus + Combat, Ranged`
+**Ranged:** `3d6 + DEX Bonus + Combat, Ranged`
+
+| TN | Condition |
+|---|---|
+| **12** | (default) |
+| **15** | for heavy cover or a fast/evasive target |
+| **9**  | for a point-blank or distracted foe |
 
 Use the **Degrees of Success** from the Core Mechanic. A **Near Miss** (Success with a Cost) still grazes or forces the target back, but costs ammo, position, or leaves you open.
 
@@ -228,16 +225,29 @@ Use the **Degrees of Success** from the Core Mechanic. A **Near Miss** (Success 
 
 Subtract the target's **Armour Soak** from the weapon's damage roll. If any damage remains, apply it in layers:
 
-1. **Superficial Damage (HT):** Armour and grit absorb the worst of it, so remaining damage first reduces **HT**. An **HT** drop represents bruises, scrapes, becoming winded or shaky.
-2. **Real Damage (STR or DEX):** Once **HT** reaches **0**, extra damage spills into **STR** (blunt trauma, broken ribs) or **DEX** (limping, impaired limbs). The attacker or GM picks which physical Stat takes the hit.
-3. **Down and Out:** Any Stat at **0** leaves you **Down** (unable to stand or act effectively). If **two Stats** reach **0**, you are **Out / Dying** and need immediate stabilization.
+### Superficial Damage (HT):
+
+Armour and grit absorb the worst of it, so remaining damage first reduces **HT**. An **HT** drop represents bruises, scrapes, becoming winded or shaky.
+
+### Real Damage (STR or DEX):
+
+Once **HT** reaches **0**, extra damage spills into **STR** (blunt trauma, broken ribs) or **DEX** (limping, impaired limbs). The attacker or GM picks which physical Stat takes the hit.
+
+### Down and Out:
+
+Any Stat at **0** leaves you **Down** (unable to stand or act effectively). If **two Stats** reach **0**, you are **Out / Dying** and need immediate stabilization.
 
 ## Recovery
 
-* **Catch Your Breath (Short Rest):** After a few quiet minutes, restore **1d3 HT** (or clear one minor condition).
-* **Long Rest (Cinematic):** A full night's sleep in a safe spot restores **all Stats (including STR, DEX, HT, and WILL)** to their starting values. Serious scars or conditions become narrative Traits, if the table wants them.
+### Catch Your Breath (Short Rest):
+
+After a few quiet minutes, restore **1d3 HT** (or clear one minor condition).
 
 *`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
+
+### Long Rest (Cinematic):
+
+A full night's sleep in a safe spot restores **all Stats (including STR, DEX, HT, and WILL)** to their starting values. Serious scars or conditions become narrative Traits, if the table wants them.
 
 # Powers
 
@@ -270,9 +280,17 @@ If your **WILL** is already **0**, you cannot push a Power without first catchin
 
 ## Genre Skins
 
-* **Fantasy:** Incantations (Arcana), talismans, and patron pacts.
-* **Modern / Cyberpunk:** Wetware bursts, signal ghosts, and black-market implants.
-* **Space Opera:** Psionic disciplines, harmonic drives, and shipboard conduits.
+### Fantasy:
+
+Incantations (Arcana), talismans, and patron pacts.
+
+### Modern / Cyberpunk:
+
+Wetware bursts, signal ghosts, and black-market implants.
+
+### Space Opera:
+
+Psionic disciplines, harmonic drives, and shipboard conduits.
 
 # Gear and Economy
 
@@ -299,8 +317,13 @@ New characters begin with **one Standard weapon**, **one suit of Standard armour
 
 *`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
 
-* **Range:** Standard melee reaches arm's length. Ranged weapons reliably strike across a room or street; long-range shots impose **Disadvantage**.
-* **Ammo:** Track ammo only when you roll a **Success with a Cost** or **Critical Failure** (out of charge, jammed, or down to your last clip).
+### Range:
+
+Standard melee reaches arm's length. Ranged weapons reliably strike across a room or street; long-range shots impose **Disadvantage**.
+
+### Ammo:
+
+Track ammo only when you roll a **Success with a Cost** or **Critical Failure** (out of charge, jammed, or down to your last clip).
 
 ## Armour
 
@@ -430,64 +453,55 @@ Pick one setup below to launch your first session. Each scenario gives a **Hook*
 
 # Character Sheet & Quick Reference
 
-Print this page, fill in your sheet, and fold along the dashed line to keep the core table strip facing the table.
+* **Name:** 
+* **Concept / Era:** 
 
-## Character Sheet (Half-Page)
+### Stats
 
-**Name:** _______________________  **Concept / Era:** _______________________  **Array:** [ ] Gritty  [ ] Standard  [ ] Epic
-
-### Stats (3-18 Pools & Current Bonus)
-
-| Stat | Score | Bonus | Stat | Score | Bonus |
+| Stat | Score / Bonus | Stat | Score / Bonus |
 |---|---|---|---|---|---|
-| **STR** | ____ | ____ | **INT** | ____ | ____ |
-| **DEX** | ____ | ____ | **CHA** | ____ | ____ |
-| **HT** | ____ | ____ | **WILL** | ____ | ____ |
+| **STR** |  | **INT**  |  |
+| **DEX** |  | **CHA**  |  |
+| **HT**  |  | **WILL** |  |
 
-*Status:* [ ] Normal  [ ] Down (1 Stat at 0)  [ ] Out / Dying (2 Stats at 0)
+*Status:* [ ] `Normal` [ ] `Down (1 Stat at 0)` [ ] `Out / Dying (2 Stats at 0)`
 
-### Skills (n/a = -3, 0-3)
+### Skills
 
-* **Combat, Melee:** ___  | **Combat, Ranged:** ___  | **Powers:** ___
-* **Athletics:** ___ | **Computers:** ___ | **Influence:** ___ | **Mechanics:** ___
-* **Perception:** ___ | **Pilot:** ___  | **Science:** ___ | **Stealth:** ___
+* Combat, Melee:
+* Combat, Ranged:
+* Powers:
 
-### Traits (3 Starting + Milestones)
+* Athletics:
+* Computers:
+* Influence:
+* Mechanics:
+* Perception:
+* Pilot:
+* Science:
+* Stealth:
 
-**1.** __________________________________________________
-**2.** __________________________________________________
-**3.** __________________________________________________
-4. __________________________________________________
-5. __________________________________________________
+### Traits
+
+* 1\.
+* 2\.
+* 3\.
 
 ### Gear & Armour
 
-* **Armour:** _________________________ (Soak: ____)
-* **Weapons:** _______________________________________ (Dmg: ____)
-* **Kit & Tier 0-3 Gear:** ___________________________
+* **Armour (Soak ):**
+* **Weapons (Dmg ):**
+* **Kit & Tier 0-3 Gear:**
 
-_______________________________________ **FOLD HERE** _______________________________________
+---
 
-## Quick-Reference Strip
+## Quick-Reference
 
-* **Core Roll:** `3d6 + Stat Bonus + Skill >= TN` (Untrained `n/a` = `-3`) | **Adv:** 4d6 drop lowest | **Disadv:** 4d6 drop highest
+* **Core Roll:** `3d6 + Stat Bonus + Skill >= TN` (Untrained `n/a` = `-3`) 
+* (**Adv:** 4d6 drop lowest | **Disadv:** 4d6 drop highest)
 * **TNs:** 9 Routine | 12 Standard | 15 Hard | 18 Extreme
 * **Results:** TN+5 / 6-6-6 Crit Hit | TN to TN+4 Hit | 1-2 below Cost | 3+ below Miss | 1-1-1 Crit Fail
 * **Stat Bonuses:** 3-5 `-2` | 6-8 `-1` | 9-11 `0` | 12-14 `+1` | 15-17 `+2` | 18+ `+3`
 * **Weapons & Armour:** Unarmed `1d3` | Standard `1d6` | Heavy `2d6` | Armour Soak: None `0`, Standard `2`, Heavy `4`
 * **Damage & Rest:** Soak -> **HT** (bruises) -> **STR/DEX** (real) | Short Rest: `1d3 HT` | Long Rest: Full recovery
 * **Powers:** Spend **1 WILL**; Cost = catch, Miss = fizzle (WILL spent), 1-1-1 = `1d3` extra **WILL**
-
-# Quick Reference
-
-* **Check:** `3d6 + Stat Bonus + Skill >= TN` (Adv: 4d6 drop lowest; Disadv: 4d6 drop highest)
-* **TNs:** 9 Routine | 12 Standard | 15 Hard | 18 Extreme
-* **Outcomes:** TN+5 / 6-6-6 Crit | TN..TN+4 Hit | -1..-2 Cost | -3+ Miss | 1-1-1 Crit Fail
-* **Damage:** Soak -> **HT** -> **STR/DEX** (1 stat at 0 = Down; 2 = Out/Dying)
-* **Weapons / Armour:** `1d3` / `1d6` / `2d6` | Soak `0` / `2` / `4`
-* **Powers:** Spend **1 WILL**; Cost = catch, Miss = fizzle (WILL spent), 1-1-1 = `1d3` extra **WILL**
-* **Rest:** Short `1d3 HT` | Long = full recovery
-
-*`1d3` is `1d6` where 1-2 = 1; 3-4 = 2; 5-6 = 3*
-
-Released into the public domain under **CC0 1.0 Universal**. Copy, hack, print, and share.

@@ -65,35 +65,6 @@ code {
   border-radius: 2px;
 }
 
-/* Tables: reclaim width from Pandoc's even colgroups */
-/* table {
-  width: 100% !important;
-  border-collapse: collapse;
-  table-layout: fixed;
-  font-size: 8.5pt;
-  margin: 0.4rem 0 0.7rem 0;
-}
-
-th, td {
-  border-bottom: 1px solid #d8dee4;
-  padding: 0.25rem 0.35rem;
-  text-align: left;
-  vertical-align: top;
-  overflow-wrap: anywhere;
-}
-
-thead {
-  display: table-header-group;
-}
-
-tr {
-  break-inside: avoid;
-}
-
-tbody tr:nth-child(odd) {
-  background-color: #f9fafb;
-} */
-
 blockquote {
   border-left: 3px solid #d0d7de;
   padding-left: 0.5rem;
@@ -104,6 +75,7 @@ blockquote {
 h2#core-mechanic,
 h2#mix-and-match-pairings,
 h2#damage-soak-and-spillover,
+h2#useful-kits-cost-tier-1,
 h2#setting-agnostic-the-missing-key {
   page-break-before: always;
 }
@@ -173,12 +145,12 @@ h2#assigning-stats + table th:nth-child(2),
 h2#assigning-stats + table td:nth-child(2) { white-space: nowrap; }
 
 /* 4. Stat Bonus Table (3 cols, no colgroup) */
-h2#stat-bonus-table + table th:nth-child(1),
-h2#stat-bonus-table + table td:nth-child(1) { width: 18%; white-space: nowrap; }
-h2#stat-bonus-table + table th:nth-child(2),
-h2#stat-bonus-table + table td:nth-child(2) { width: 18%; text-align: center; white-space: nowrap; }
-h2#stat-bonus-table + table th:nth-child(3),
-h2#stat-bonus-table + table td:nth-child(3) { width: 64%; }
+h2#stat-bonus-table + p + table th:nth-child(1),
+h2#stat-bonus-table + p + table td:nth-child(1) { width: 18%; white-space: nowrap; }
+h2#stat-bonus-table + p + table th:nth-child(2),
+h2#stat-bonus-table + p + table td:nth-child(2) { width: 18%; text-align: center; white-space: nowrap; }
+h2#stat-bonus-table + p + table th:nth-child(3),
+h2#stat-bonus-table + p + table td:nth-child(3) { width: 64%; }
 
 /* 5. Skill Ranks (no colgroup) */
 h2#skill-ranks + p + table th:nth-child(1),
@@ -198,10 +170,10 @@ h2#skill-ranks + p + table td:nth-child(3) {
 }
 
 /* 6. Mix-and-Match Pairings (2 cols) */
-h2#mix-and-match-pairings + table colgroup > col:nth-child(1) { width: 56% !important; }
-h2#mix-and-match-pairings + table colgroup > col:nth-child(2) { width: 44% !important; }
-h2#mix-and-match-pairings + table th:nth-child(2),
-h2#mix-and-match-pairings + table td:nth-child(2) { white-space: nowrap; }
+h2#mix-and-match-pairings + p + table colgroup > col:nth-child(1) { width: 56% !important; }
+h2#mix-and-match-pairings + p + table colgroup > col:nth-child(2) { width: 44% !important; }
+h2#mix-and-match-pairings + p + table th:nth-child(2),
+h2#mix-and-match-pairings + p + table td:nth-child(2) { white-space: nowrap; }
 
 /* 7 & 8. Weapons and Armour (exact twin geometry across the 1d3 note) */
 h2#weapons-and-armour + table colgroup > col:nth-child(1) { width: 28% !important; }
@@ -272,29 +244,29 @@ h2#armour + table td:nth-child(2) { text-align: center; white-space: nowrap; }
 /* 14-16. Bestiary (7 cols: Adversary, HT, Def, Atk, Dmg, Soak, Notes) */
 h2#classic-fantasy + table colgroup > col:nth-child(1),
 h2#modern-supernatural-cyberpunk + table colgroup > col:nth-child(1),
-h2#space-opera + table colgroup > col:nth-child(1) { width: 21% !important; }
+h2#space-opera-1 + table colgroup > col:nth-child(1) { width: 21% !important; }
 
 h2#classic-fantasy + table colgroup > col:nth-child(n+2):nth-child(-n+6),
 h2#modern-supernatural-cyberpunk + table colgroup > col:nth-child(n+2):nth-child(-n+6),
-h2#space-opera + table colgroup > col:nth-child(n+2):nth-child(-n+6) { width: 6.5% !important; }
+h2#space-opera-1 + table colgroup > col:nth-child(n+2):nth-child(-n+6) { width: 6.5% !important; }
 
 h2#classic-fantasy + table colgroup > col:nth-child(7),
 h2#modern-supernatural-cyberpunk + table colgroup > col:nth-child(7),
-h2#space-opera + table colgroup > col:nth-child(7) { width: 46.5% !important; }
+h2#space-opera-1 + table colgroup > col:nth-child(7) { width: 46.5% !important; }
 
 h2#classic-fantasy + table th:nth-child(1),
 h2#classic-fantasy + table td:nth-child(1),
 h2#modern-supernatural-cyberpunk + table th:nth-child(1),
 h2#modern-supernatural-cyberpunk + table td:nth-child(1),
-h2#space-opera + table th:nth-child(1),
-h2#space-opera + table td:nth-child(1) { white-space: nowrap; }
+h2#space-opera-1 + table th:nth-child(1),
+h2#space-opera-1 + table td:nth-child(1) { white-space: nowrap; }
 
 h2#classic-fantasy + table th:nth-child(n+2):nth-child(-n+6),
 h2#classic-fantasy + table td:nth-child(n+2):nth-child(-n+6),
 h2#modern-supernatural-cyberpunk + table th:nth-child(n+2):nth-child(-n+6),
 h2#modern-supernatural-cyberpunk + table td:nth-child(n+2):nth-child(-n+6),
-h2#space-opera + table th:nth-child(n+2):nth-child(-n+6),
-h2#space-opera + table td:nth-child(n+2):nth-child(-n+6) { text-align: center; white-space: nowrap; }
+h2#space-opera-1 + table th:nth-child(n+2):nth-child(-n+6),
+h2#space-opera-1 + table td:nth-child(n+2):nth-child(-n+6) { text-align: center; white-space: nowrap; }
 
 /* 17. Character Sheet Stats (6 cols, no colgroup) */
 h3#stats-3-18-pools-current-bonus + table th,
@@ -303,4 +275,31 @@ h3#stats-3-18-pools-current-bonus + table td { width: 16.66%; text-align: center
 /* Keep compact callouts/blocks intact */
 blockquote, .sheet-block {
   break-inside: avoid;
+}
+
+h1#character-sheet-quick-reference + ul,
+h3#skills-1 + ul,
+h3#traits-1 + ul,
+h3#gear-armour + ul,
+h2#quick-reference + ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1#character-sheet-quick-reference + ul li,
+h3#skills-1 + ul li,
+h3#traits-1 + ul li,
+h3#gear-armour + ul li,
+h2#quick-reference + ul li {
+  margin: 0 1em;
+}
+
+h1#character-sheet-quick-reference + ul li p,
+h3#skills-1 + ul li p,
+h3#traits-1 + ul li p,
+h3#gear-armour + ul li p,
+h2#quick-reference + ul li p {
+  margin: 0;
+  padding: 0;
 }
